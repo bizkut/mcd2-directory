@@ -1,6 +1,6 @@
 # mcd2-directory
 
-The meeting point of the **Minecraft Dungeons 2 community multiplayer server**. It works together with
+The meeting point of the **Minecraft Dungeons II community multiplayer server**. It works together with
 [mcd2-multiplayer](https://github.com/bizkut/mcd2-multiplayer), which brings online play to jailbroken PS5 consoles.
 
 **You only want to play?** Then you do not need this. Get [mcd2-multiplayer](https://github.com/bizkut/mcd2-multiplayer); it already knows a server.
