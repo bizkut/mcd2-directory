@@ -5,6 +5,16 @@ import type { Party } from "./status.ts";
 const TITLE = "Minecraft Dungeons II - community server";
 const REPOSITORY = "https://github.com/bizkut/mcd2-directory";
 
+// Only on the live server: who runs an own one has other players and another setup.
+const HOW_TO = `<h2>How to play</h2>
+<p>You need your own copy of Minecraft Dungeons II (version 01.100.100) and a jailbroken PS5.</p>
+<ul>
+<li><strong>Easiest:</strong> install the <a href="https://github.com/bizkut/mcd2-launcher/releases/latest">Online Launcher</a>, also in ProsperoStore, and open it. It starts everything.</li>
+<li><strong>Or</strong> load the <a href="https://github.com/bizkut/mcd2-multiplayer/releases/latest">mcd2-server payload</a> yourself and start the game.</li>
+</ul>
+<p>Then create an online hero and share your party code. The <a href="https://github.com/bizkut/mcd2-multiplayer#readme">guide</a> explains every step.</p>
+`;
+
 const STYLE = `
 :root { color-scheme: light dark; }
 body { max-width: 50rem; margin: 2rem auto; padding: 0 1rem; font: 1.125rem/1.5 system-ui, sans-serif; }
@@ -78,7 +88,7 @@ ${numbers.map(([name, value]) => `<tr><th scope="row">${name}</th><td>${value}</
 <h2>Parties</h2>
 ${list.length ? table : "<p>Nobody is playing right now.</p>"}
 <p>Updated ${time(updated)}, reloads every 5 minutes.</p>
-<p><small>This is an unofficial server. It is not made or supported by the makers of the game.
+${showRepository ? HOW_TO : ""}<p><small>This is an unofficial server. It is not made or supported by the makers of the game.
 This page shows no names, party codes or addresses.${showRepository ? ` <a href="${REPOSITORY}">Source code</a>` : ""}</small></p>
 </body>
 </html>

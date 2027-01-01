@@ -1747,12 +1747,12 @@ it("shows an empty page to anyone, with strict headers", async () => {
 	});
 });
 
-it("links to the source code only when the operator wants it", async () => {
+it("links to the source code and explains how to play only when the operator wants it", async () => {
 	Object.assign(env, { SHOW_REPOSITORY: true });
 	try {
-		expect(await (await open()).text()).toContain(
-			'<a href="https://github.com/bizkut/mcd2-directory">',
-		);
+		const page = await (await open()).text();
+		expect(page).toContain('<a href="https://github.com/bizkut/mcd2-directory">');
+		expect(page).toContain('<a href="https://github.com/bizkut/mcd2-launcher/releases/latest">');
 	} finally {
 		Object.assign(env, { SHOW_REPOSITORY: false });
 	}
