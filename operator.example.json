@@ -1,0 +1,5 @@
+{
+	"accountId": "your Cloudflare account id",
+	"domain": "tracker.example.com",
+	"showRepository": false
+}
